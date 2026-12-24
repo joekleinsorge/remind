@@ -27,7 +27,7 @@ spec:
         seccompProfile: {type: RuntimeDefault}
       containers:
         - name: remind
-          image: ghcr.io/joekleinsorge/remind:main
+          image: ghcr.io/joekleinsorge/remind:main@sha256:965f26ab785454735e855fe746cde20ee4bab66037576059fb435e26ca7d83db
           args: ["--serve=127.0.0.1:8080", "--config=/config/remind.json"]
           env:
             - {name: REMIND_TIMEZONE, value: America/New_York}
