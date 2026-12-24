@@ -12,4 +12,4 @@ resources:
 
 images:
   - name: ghcr.io/joekleinsorge/remind
-    newTag: main@sha256:965f26ab785454735e855fe746cde20ee4bab66037576059fb435e26ca7d83db
+    newTag: main@sha256:03f0b2025b7429e64e004957ee0bee2c1dc15945da1d79190c7e9c452aa80f42
